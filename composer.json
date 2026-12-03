@@ -1,7 +1,7 @@
 {
     "name": "interline/ilpedibus-ls",
-    "description": "IlPedibus eZPublish Legacy Extension",
-    "type": "ezpublish-legacy-extension",
+    "description": "IlPedibus eZPublish Legacy Extension Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "authors": [
         {
             "name": "Interline",
@@ -19,6 +19,7 @@
         "interline/ilpedibus_reserved_area-ls": "*"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "ilpedibus"
     }
 }
